@@ -1,7 +1,5 @@
 
-"""Aim : Search for an Element 
-  in a 1-D array using linear search. 
-  Explain its time complexity."""
+#Aim : Search for an Element in a 1-D array using linear search. Explain its time complexity.
 
 
 numbers = [10, 20, 30, 40, 50]
@@ -15,3 +13,6 @@ for i, n in enumerate(numbers):
 
 else:
   print("Element Not Found")
+
+
+#Conclusion: In the worst case Linear Search may check every element, so it takes O(n) time.
