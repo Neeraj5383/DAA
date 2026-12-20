@@ -1,4 +1,9 @@
 
+"""Aim : Search for an Element 
+  in a 1-D array using linear search. 
+  Explain its time complexity."""
+
+
 numbers = [10, 20, 30, 40, 50]
 key = 40
 
